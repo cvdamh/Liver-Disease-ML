@@ -1,0 +1,61 @@
+Model,Method,Metric,Score
+Decision Tree,Original,Accuracy,0.7368421052631579
+Logistic Regression,Original,Accuracy,0.7280701754385965
+Random Forest,Original,Accuracy,0.7192982456140351
+SVM,Original,Accuracy,0.7105263157894737
+KNN,Original,Accuracy,0.7017543859649122
+Logistic Regression,Random Oversampling,Accuracy,0.7368421052631579
+Decision Tree,Random Oversampling,Accuracy,0.7280701754385965
+Random Forest,Random Oversampling,Accuracy,0.7192982456140351
+SVM,Random Oversampling,Accuracy,0.7017543859649122
+KNN,Random Oversampling,Accuracy,0.6228070175438597
+Decision Tree,SMOTENC,Accuracy,0.7631578947368421
+Random Forest,SMOTENC,Accuracy,0.7543859649122807
+Logistic Regression,SMOTENC,Accuracy,0.7368421052631579
+SVM,SMOTENC,Accuracy,0.7192982456140351
+KNN,SMOTENC,Accuracy,0.6666666666666666
+Decision Tree,Original,Precision_1,0.8805970149253731
+Logistic Regression,Original,Precision_1,0.9166666666666666
+Random Forest,Original,Precision_1,0.8769230769230769
+SVM,Original,Precision_1,0.9285714285714286
+KNN,Original,Precision_1,0.7473684210526316
+Logistic Regression,Random Oversampling,Precision_1,0.9322033898305084
+Decision Tree,Random Oversampling,Precision_1,0.8787878787878788
+Random Forest,Random Oversampling,Precision_1,0.8769230769230769
+SVM,Random Oversampling,Precision_1,0.9272727272727272
+KNN,Random Oversampling,Precision_1,0.7878787878787878
+Decision Tree,SMOTENC,Precision_1,0.875
+Random Forest,SMOTENC,Precision_1,0.8955223880597015
+Logistic Regression,SMOTENC,Precision_1,0.9322033898305084
+SVM,SMOTENC,Precision_1,0.9016393442622951
+KNN,SMOTENC,Precision_1,0.7721518987341772
+Decision Tree,Original,Recall_1,0.7283950617283951
+Logistic Regression,Original,Recall_1,0.6790123456790124
+Random Forest,Original,Recall_1,0.7037037037037037
+SVM,Original,Recall_1,0.6419753086419753
+KNN,Original,Recall_1,0.8765432098765432
+Logistic Regression,Random Oversampling,Recall_1,0.6790123456790124
+Decision Tree,Random Oversampling,Recall_1,0.7160493827160493
+Random Forest,Random Oversampling,Recall_1,0.7037037037037037
+SVM,Random Oversampling,Recall_1,0.6296296296296297
+KNN,Random Oversampling,Recall_1,0.6419753086419753
+Decision Tree,SMOTENC,Recall_1,0.7777777777777778
+Random Forest,SMOTENC,Recall_1,0.7407407407407407
+Logistic Regression,SMOTENC,Recall_1,0.6790123456790124
+SVM,SMOTENC,Recall_1,0.6790123456790124
+KNN,SMOTENC,Recall_1,0.7530864197530864
+Decision Tree,Original,F1_1,0.7972972972972973
+Logistic Regression,Original,F1_1,0.7801418439716312
+Random Forest,Original,F1_1,0.7808219178082192
+SVM,Original,F1_1,0.7591240875912408
+KNN,Original,F1_1,0.8068181818181818
+Logistic Regression,Random Oversampling,F1_1,0.7857142857142857
+Decision Tree,Random Oversampling,F1_1,0.7891156462585034
+Random Forest,Random Oversampling,F1_1,0.7808219178082192
+SVM,Random Oversampling,F1_1,0.75
+KNN,Random Oversampling,F1_1,0.7074829931972789
+Decision Tree,SMOTENC,F1_1,0.8235294117647058
+Random Forest,SMOTENC,F1_1,0.8108108108108109
+Logistic Regression,SMOTENC,F1_1,0.7857142857142857
+SVM,SMOTENC,F1_1,0.7746478873239436
+KNN,SMOTENC,F1_1,0.7625
